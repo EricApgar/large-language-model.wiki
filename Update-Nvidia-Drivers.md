@@ -1,3 +1,5 @@
+To enable a smooth running of the LLM on your device, be sure to update the GPU drivers before installing the appropriate version of CUDA required by the LLM. This page is for Nvidia drivers but the process should be similar for any other GPU maker.
+
 ## Check the Current Driver Version
 On your device: 
 ```
