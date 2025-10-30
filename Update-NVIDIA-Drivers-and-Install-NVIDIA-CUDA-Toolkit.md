@@ -1,4 +1,4 @@
-How to update the NVIDIA drivers for Linux Mint.
+# Update the NVIDIA drivers for Linux Mint
 
 ### Check system OS details:
 ```
@@ -52,3 +52,5 @@ If you don't reboot and try to run ```nvidia-smi``` you'll probably get a versio
 ```
 nvidia-smi
 ```
+
+# Install NVIDIA CUDA Toolkit
