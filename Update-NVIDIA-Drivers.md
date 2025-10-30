@@ -1,6 +1,6 @@
 How to update the NVIDIA drivers for Linux Mint.
 
-Check system OS details:
+### Check system OS details:
 ```
 cat /etc/os-release | sed -n '1,6p'
 ```
@@ -15,3 +15,40 @@ PRETTY_NAME="Linux Mint 22.1"
 VERSION_ID="22.1"
 ```
 
+### See current NVIDIA drivers
+```
+nvidia-smi
+```
+
+### Get the recommended driver
+```
+sudo apt update
+sudo apt install -y ubuntu-drivers-common
+```
+
+Show the recommended driver version if interested
+```
+ubuntu-drivers devices
+```
+
+### Install exactly what it recommends (or auto)
+```
+sudo ubuntu-drivers autoinstall
+```
+
+### Ensure kernel bits for DKMS module builds
+```
+sudo apt install -y dkms linux-headers-$(uname -r)
+```
+
+### Reboot to load the kernel module
+```
+sudo reboot
+```
+
+If you don't reboot and try to run ```nvidia-smi``` you'll probably get a version mismatch.
+
+### Confirm drivers updated
+```
+nvidia-smi
+```
