@@ -90,3 +90,21 @@ sudo apt update
 
 sudo apt install -y cuda-toolkit-13-0
 ```
+
+### Update system to point to NVCC
+```
+sudo update-alternatives --install /usr/local/cuda cuda /usr/local/cuda-13.0 130
+sudo update-alternatives --config cuda
+```
+
+### Add CUDA to the path
+```
+echo 'export PATH=/usr/local/cuda/bin:$PATH' >> ~/.bashrc
+echo 'export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc
+source ~/.bashrc
+```
+
+### Confirm install successful
+```
+nvcc --version
+```
