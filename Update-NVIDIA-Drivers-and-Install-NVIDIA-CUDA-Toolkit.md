@@ -54,3 +54,9 @@ nvidia-smi
 ```
 
 # Install NVIDIA CUDA Toolkit
+
+### Delete old versions of the CUDA Toolkit and clean up the purged packages
+```
+sudo apt purge -y nvidia-cuda-toolkit nvidia-cuda-toolkit-doc
+sudo apt autoremove -y
+```
