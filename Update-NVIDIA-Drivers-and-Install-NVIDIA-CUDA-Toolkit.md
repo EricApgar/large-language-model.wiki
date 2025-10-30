@@ -60,3 +60,33 @@ nvidia-smi
 sudo apt purge -y nvidia-cuda-toolkit nvidia-cuda-toolkit-doc
 sudo apt autoremove -y
 ```
+
+### Find out which version of Ubuntu your Linux Mint OS corresponds to
+```
+grep -E 'UBUNTU_CODENAME|NAME=|VERSION=' /etc/os-release
+```
+
+Look up the ```UBUNTU_CODENAME``` online to find out which version of Ubuntu this is.
+
+### Navigate to the proper keyring file to download
+See all files here: [NVIDIA Downloads](https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/)
+
+I think there should be just one "cuda-keyring..." file.
+
+#### Side Note:
+*Why cuda-keyring_1.1-1_all.deb?*
+
+ChatGPT:  
+"NVIDIA’s official install guide says: for network repo installation, first install cuda-keyring, then apt update, then install cuda-toolkit. That keyring package adds NVIDIA’s GPG key and apt source; you don’t hand-pick dozens of .deb files from that directory. 
+[NVIDIA Docs](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/)
+
+You can also see cuda-keyring_1.1-1_all.deb in the Ubuntu 24.04 repo index itself (it’s tiny—just the key and repo metadata)."
+
+### Download and install the keyring file
+```
+wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i cuda-keyring_1.1-1_all.deb
+sudo apt update
+
+sudo apt install -y cuda-toolkit-13-0
+```
