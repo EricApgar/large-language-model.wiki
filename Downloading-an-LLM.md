@@ -15,7 +15,7 @@ So it looks like a full new commit, but under the hood it’s reusing almost all
 
 ### How the HF cache is structured
 
-In your `cache_dir` (e.g. `/home/eric/Repos/model_cache`), each model repo gets its own folder like:
+In your `cache_dir` (e.g. `/.../Repos/model_cache`), each model repo gets its own folder like:
 
 ```text
 models--openai--gpt-oss-20b/
