@@ -108,7 +108,7 @@ So different revisions of `openai/gpt-oss-20b` are often mostly the **same under
 If you run `ls -R` on:
 
 ```bash
-ls -R /home/eric/Repos/model_cache/models--openai--gpt-oss-20b
+ls -R /.../model_cache/models--openai--gpt-oss-20b
 ```
 
 you should see:
