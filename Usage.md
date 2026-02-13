@@ -44,8 +44,8 @@ print(response)
 | Parameter | Type | Description |
 |-|-|-|
 | prompt | str | What to ask of the LLM. |
-| images | list | List of PIL.Image images. |
-| max_tokens |  |  |
-| temperature | float |  |
+| images | list | List of PIL.Image images. ```from PIL import image``` |
+| max_tokens | int | Max number of tokens to generate in response. |
+| temperature | float | LLM temperature. |
 
 
