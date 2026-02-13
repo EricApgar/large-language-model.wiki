@@ -1,3 +1,5 @@
+Updating the drivers to use your GPU for LLM use.
+
 # Update the NVIDIA drivers for Linux Mint
 
 ### Check system OS details:
