@@ -1,5 +1,5 @@
 ## Main
-### [Usage](https://github.com/EricApgar/large-language-model/wiki/Usage)  
+[Usage](https://github.com/EricApgar/large-language-model/wiki/Usage)  
 
 ## Other
 [GPU Setup](https://github.com/EricApgar/large-language-model/wiki/Update-NVIDIA-Drivers-and-Install-NVIDIA-CUDA-Toolkit)  
